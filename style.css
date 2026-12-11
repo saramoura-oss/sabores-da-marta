@@ -1,0 +1,151 @@
+:root {
+    --cor-terracota: #a63a2b;
+    --cor-terracota-escura: #7e281d;
+    --cor-chocolate: #3b231b;
+    --cor-dourado: #b87a14;
+    --cor-creme: #fdf7f0;
+    --cor-rose-pastel: #faece6;
+}
+
+body {
+    background-color: var(--cor-creme);
+    color: var(--cor-chocolate);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+h1, h2, .navbar-brand {
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+section[id] {
+    scroll-margin-top: 76px;
+}
+
+.bg-marca {
+    background-color: var(--cor-terracota) !important;
+}
+
+.text-marca {
+    color: var(--cor-terracota) !important;
+}
+
+.text-dourado {
+    color: var(--cor-dourado) !important;
+}
+
+.bg-suave {
+    background-color: var(--cor-rose-pastel);
+}
+
+.rodape-cacau {
+    background-color: var(--cor-chocolate);
+}
+
+.btn-marca {
+    background-color: var(--cor-terracota);
+    color: #ffffff;
+    border-color: var(--cor-terracota);
+}
+
+.btn-marca:hover,
+.btn-marca.active {
+    background-color: var(--cor-terracota-escura);
+    color: #ffffff;
+    border-color: var(--cor-terracota-escura);
+}
+
+.btn-outline-marca {
+    color: var(--cor-terracota);
+    border-color: var(--cor-terracota);
+}
+
+.btn-outline-marca:hover,
+.btn-outline-marca.active {
+    background-color: var(--cor-terracota);
+    color: #ffffff;
+}
+
+.hero-banner {
+    background: linear-gradient(125deg, var(--cor-chocolate), var(--cor-terracota));
+    color: #ffffff;
+}
+
+.card-produto {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-produto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(59, 35, 27, 0.12) !important;
+}
+
+.card-produto img {
+    height: 185px;
+    object-fit: cover;
+}
+
+.whatsapp-flutuante {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1050;
+    background-color: #25d366;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 999px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-flutuante:hover {
+    background-color: #1ebe5d;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Desafio Extra: Modo Escuro */
+body.modo-escuro {
+    background-color: #181210;
+    color: #f6ede8;
+}
+
+body.modo-escuro .bg-suave {
+    background-color: #221815;
+}
+
+body.modo-escuro .card {
+    background-color: #241916;
+    color: #f6ede8;
+}
+
+body.modo-escuro .list-group-item {
+    background-color: #2e201c;
+    color: #f6ede8;
+    border-color: #46322c;
+}
+
+body.modo-escuro .text-muted {
+    color: #cbb8b0 !important;
+}
+
+body.modo-escuro .form-control {
+    background-color: #181210;
+    color: #f6ede8;
+    border-color: #5a4139;
+}
+
+/* Responsividade Extra para Telas Pequenas */
+@media (max-width: 576px) {
+    .hero-banner h1 {
+        font-size: 2rem;
+    }
+
+    .whatsapp-flutuante {
+        right: 14px;
+        bottom: 14px;
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+}
